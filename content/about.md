@@ -15,7 +15,7 @@ write up what happened.
 
 Most of it is self-directed. I work Hack The Box machines while they're still
 active, when there are no public writeups to lean on, and publish mine only
-once the box has retired. I've also finished the Dante and P.O.O. Pro Labs,
+once the box has retired. I've also finished the Dante, Zephyr and P.O.O. Pro Labs,
 which are whole networks rather than single targets: pivoting between hosts,
 moving laterally, and chaining a domain instead of popping one box.
 
@@ -64,11 +64,17 @@ domain builds, network segmentation.
 - [Google Cybersecurity Certificate](https://www.coursera.org/account/accomplishments/specialization/ACNFHDZXRVIJ) — Coursera specialisation
 - CPTS — HTB Certified Penetration Testing Specialist, in progress
 - OSCP — next after CPTS
+- [HTB Pro Labs: Zephyr](/images/certs/zephyr.png) — Certificate of Completion, Nov 2026
+- [HTB Pro Labs: Dante](/images/certs/dante.png) — Certificate of Completion, Oct 2025
+
+![HTB Pro Labs Zephyr certificate of completion](/images/certs/zephyr.png)
+
+![HTB Pro Labs Dante certificate of completion](/images/certs/dante.png)
 
 ## Hack The Box
 
 [My profile](https://profile.hackthebox.com/profile/019d7feb-62bf-71b2-91b4-3f2626fb6acf)
-covers the Dante and P.O.O. Pro Labs, plus machines worked while active and
+covers the Dante, Zephyr and P.O.O. Pro Labs, plus machines worked while active and
 written up after they retired.
 
 ## Get in touch
